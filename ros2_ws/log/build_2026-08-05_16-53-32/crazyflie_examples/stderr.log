@@ -1,0 +1,14 @@
+[0mCMake Error: The current CMakeCache.txt directory /home/mouha/cf_esp_cmd/ros2_ws/build/crazyflie_examples/CMakeCache.txt is different than the directory /home/mouha/crazyflie/ros2_ws/build/crazyflie_examples where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m
+/usr/lib/python3/dist-packages/setuptools/_distutils/cmd.py:66: SetuptoolsDeprecationWarning: setup.py install is deprecated.
+!!
+
+        ********************************************************************************
+        Please avoid running ``setup.py`` directly.
+        Instead, use pypa/build, pypa/installer or other
+        standards-based tools.
+
+        See https://blog.ganssle.io/articles/2021/10/setup-py-deprecated.html for details.
+        ********************************************************************************
+
+!!
+  self.initialize_options()

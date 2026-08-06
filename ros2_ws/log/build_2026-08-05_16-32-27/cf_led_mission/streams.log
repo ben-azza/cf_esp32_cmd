@@ -1,0 +1,17 @@
+[1.779s] Invoking command in '/home/mouha/cf_esp_cmd/ros2_ws/build/cf_led_mission': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mouha/cf_esp_cmd/ros2_ws/build/cf_led_mission/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mouha/cf_esp_cmd/ros2_ws/install/cf_led_mission/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mouha/cf_esp_cmd/ros2_ws/build/cf_led_mission/build --no-deps symlink_data
+[2.093s] running develop
+[2.313s] running egg_info
+[2.335s] writing cf_led_mission.egg-info/PKG-INFO
+[2.335s] writing dependency_links to cf_led_mission.egg-info/dependency_links.txt
+[2.336s] writing entry points to cf_led_mission.egg-info/entry_points.txt
+[2.336s] writing requirements to cf_led_mission.egg-info/requires.txt
+[2.336s] writing top-level names to cf_led_mission.egg-info/top_level.txt
+[2.378s] reading manifest file 'cf_led_mission.egg-info/SOURCES.txt'
+[2.378s] writing manifest file 'cf_led_mission.egg-info/SOURCES.txt'
+[2.401s] running build_ext
+[2.401s] Creating /home/mouha/cf_esp_cmd/ros2_ws/install/cf_led_mission/lib/python3.12/site-packages/cf-led-mission.egg-link (link to .)
+[2.401s] Installing mission_node script to /home/mouha/cf_esp_cmd/ros2_ws/install/cf_led_mission/lib/cf_led_mission
+[2.402s] 
+[2.402s] Installed /home/mouha/cf_esp_cmd/ros2_ws/build/cf_led_mission
+[2.402s] running symlink_data
+[2.443s] Invoked command in '/home/mouha/cf_esp_cmd/ros2_ws/build/cf_led_mission' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mouha/cf_esp_cmd/ros2_ws/build/cf_led_mission/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mouha/cf_esp_cmd/ros2_ws/install/cf_led_mission/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mouha/cf_esp_cmd/ros2_ws/build/cf_led_mission/build --no-deps symlink_data

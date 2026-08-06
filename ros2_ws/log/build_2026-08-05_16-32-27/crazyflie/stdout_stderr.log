@@ -1,0 +1,61 @@
+[0mCMake Error: The current CMakeCache.txt directory /home/mouha/cf_esp_cmd/ros2_ws/build/crazyflie/CMakeCache.txt is different than the directory /home/mouha/crazyflie/ros2_ws/build/crazyflie where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m
+[ 22%] Built target crazyflieLinkCpp
+[ 27%] Built target teleop
+[ 35%] Built target crazyflie_cpp
+[ 55%] Built target listMemories
+[ 55%] Built target battery
+[ 55%] Built target scan
+[ 55%] Built target listParams
+[ 60%] Built target listLogVariables
+[ 70%] Built target console
+[ 70%] Built target comCheck
+[ 75%] Built target log
+[ 80%] Built target version
+[ 85%] Built target reboot
+[ 90%] Built target crazyflie_server
+[ 95%] Built target downloadUSDLogfile
+[100%] Built target setParam
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/lib/crazyflie/comCheck
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/lib/crazyflie/scan
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/lib/crazyflie/listParams
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/lib/crazyflie/listLogVariables
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/lib/crazyflie/listMemories
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/lib/crazyflie/reboot
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/lib/crazyflie/battery
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/lib/crazyflie/version
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/lib/crazyflie/console
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/lib/crazyflie/log
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/lib/crazyflie/setParam
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/lib/crazyflie/downloadUSDLogfile
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/lib/crazyflie/teleop
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/lib/crazyflie/crazyflie_server
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/lib/crazyflie/chooser.py
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/lib/crazyflie/cfmult.py
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/lib/crazyflie/aideck_streamer.py
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/lib/crazyflie/flash.py
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/share/crazyflie//launch/launch.py
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/share/crazyflie//launch/launch_teleop2.py
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/share/crazyflie//launch/teleop_launch.py
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/share/crazyflie//config/aideck_streamer.yaml
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/share/crazyflie//config/config.rviz
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/share/crazyflie//config/crazyflies.yaml
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/share/crazyflie//config/motion_capture.yaml
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/share/crazyflie//config/server.yaml
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/share/crazyflie//config/teleop.yaml
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/share/ament_index/resource_index/package_run_dependencies/crazyflie
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/share/ament_index/resource_index/parent_prefix_path/crazyflie
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/share/crazyflie/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/share/crazyflie/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/share/crazyflie/environment/path.sh
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/share/crazyflie/environment/path.dsv
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/share/crazyflie/local_setup.bash
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/share/crazyflie/local_setup.sh
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/share/crazyflie/local_setup.zsh
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/share/crazyflie/local_setup.dsv
+-- Symlinking: /home/mouha/crazyflie/ros2_ws/install/crazyflie/share/crazyflie/package.dsv
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/share/ament_index/resource_index/packages/crazyflie
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/share/crazyflie/cmake/crazyflieConfig.cmake
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/share/crazyflie/cmake/crazyflieConfig-version.cmake
+-- Up-to-date symlink: /home/mouha/crazyflie/ros2_ws/install/crazyflie/share/crazyflie/package.xml

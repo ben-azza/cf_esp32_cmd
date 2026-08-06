@@ -3,6 +3,7 @@ setup.cfg
 setup.py
 cf_led_mission/__init__.py
 cf_led_mission/mission_node.py
+cf_led_mission/tempCodeRunnerFile.py
 cf_led_mission.egg-info/PKG-INFO
 cf_led_mission.egg-info/SOURCES.txt
 cf_led_mission.egg-info/dependency_links.txt
